@@ -1,0 +1,12 @@
+{
+  "name": "blog",
+  "private": true,
+  "scripts": {
+    "dev": "sass resources/scss/app.scss public/css/app.css --no-source-map",
+    "watch": "sass resources/scss/app.scss public/css/app.css --watch --no-source-map",
+    "build": "sass resources/scss/app.scss public/css/app.css --style=compressed --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.70"
+  }
+}
